@@ -1,6 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
 import Work from "@/components/work/Work";
+import ZoomableImage from "@/components/ui/zoomable-image";
 
 export default function About() {
   return (
@@ -53,7 +53,7 @@ export default function About() {
           </p>
         </div>
         <div className="mb-4 md:mb-0">
-          <Image
+          <ZoomableImage
             className="h-auto w-[220px] rounded-lg grayscale"
             src="/images/authors/abdirisak.jpeg"
             alt="Abdirisak Abdullahi"
