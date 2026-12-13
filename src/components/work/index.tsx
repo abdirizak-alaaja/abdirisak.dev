@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Database, Workflow, type LucideIcon } from "lucide-react";
+import { Workflow, type LucideIcon } from "lucide-react";
 
 type Job = {
   date: string;
@@ -82,7 +82,7 @@ export const skillsData: { category: string; items: Skill[] }[] = [
       { name: "JavaScript", icon: skillIcon("javascript") },
       { name: "TypeScript", icon: skillIcon("typescript") },
       { name: "Python", icon: skillIcon("python") },
-      { name: "SQL", icon: Database },
+      { name: "Dart", icon: skillIcon("dart") },
     ],
   },
   {
@@ -93,6 +93,7 @@ export const skillsData: { category: string; items: Skill[] }[] = [
       { name: "Tailwind CSS", icon: skillIcon("tailwindcss") },
       { name: "Node.js", icon: skillIcon("nodejs") },
       { name: "Express", icon: skillIcon("express"), invertInDark: true },
+      { name: "Flutter", icon: skillIcon("flutter") },
     ],
   },
   {
