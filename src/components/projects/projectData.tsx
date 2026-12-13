@@ -71,4 +71,12 @@ export const projects: Project[] = [
     tag: [{ name: "Python", icon: icon("python") }, { name: "Pygame" }],
     sourceUrl: "https://github.com/abdirizak-alaaja/Tank-on-Fire",
   },
+  {
+    title: "Space Invaders",
+    description:
+      "A simple implementation of the Space Invaders arcade game using Python and Pygame.",
+    category: "Games",
+    tag: [{ name: "Python", icon: icon("python") }, { name: "Pygame" }],
+    sourceUrl: "https://github.com/abdirizak-alaaja/space-invaders",
+  },
 ];
